@@ -1,0 +1,8 @@
+numpy
+pandas
+plotly>=6
+kaleido>=1
+nbformat>=4.2.0
+matplotlib
+seaborn
+ipykernel
